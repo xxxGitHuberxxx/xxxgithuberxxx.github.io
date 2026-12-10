@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ch.masilano.farben",
+      "sha256_cert_fingerprints": [
+        "83:2C:71:9A:F2:14:0A:FA:3C:AC:A1:D0:88:50:DC:B9:74:04:AB:22:A5:86:4C:D7:59:70:9A:FD:F2:25:3A:29"
+      ]
+    }
+  }
+]
